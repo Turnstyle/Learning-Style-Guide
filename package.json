@@ -1,0 +1,21 @@
+{
+  "name": "ai-learning-style-audit",
+  "version": "1.0.0",
+  "description": "A short voice chat that discovers how you learn best—and turns it into a simple plan you can actually follow.",
+  "private": true,
+  "scripts": {
+    "start": "serve"
+  },
+  "dependencies": {
+    "@google/genai": "^1.28.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "serve": "^14.2.3",
+    "typescript": "^5.5.3"
+  },
+  "license": "MIT"
+}

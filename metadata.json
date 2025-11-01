@@ -1,0 +1,7 @@
+{
+  "name": "AI Learning Style Audit",
+  "description": "Describe your learning goals and get a personalized plan to help you learn faster and with less friction.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
